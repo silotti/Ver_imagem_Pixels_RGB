@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Pixel Manipulation by Leonardo Silotti</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      background: #f4f4f4;
+      margin: 0;
+    }
+
+    canvas {
+      border: 1px solid black;
+      margin: 10px;
+    }
+
+    .controls {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Image Pixel Manipulation by Leonardo Silotti</h1>
+  <input type="file" id="imageLoader" accept="image/*">
+  <canvas id="imageCanvas" width="500" height="500"></canvas>
+
+  <div class="controls">
+    <button id="zoomIn">Zoom In</button>
+    <button id="zoomOut">Zoom Out</button>
+    <br><br>
+    <label for="colorPicker">Choose Pixel Color: </label>
+    <input type="color" id="colorPicker">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
